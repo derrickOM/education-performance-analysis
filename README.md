@@ -18,6 +18,13 @@ This project uses a synthetic dataset of 1200 learners with Baseline and Endline
 - Analyzed outcomes by grade, gender, district, attendance and intervention participation.
 - Developed an interactive Excel dashboard.
 
+## Key Findings
+- Literacy improved by 7.30 percentage points.
+- Numeracy improved by 6.24 percentage points.
+- Very high attendance learners recorded the greatest improvements in both subjects.
+- Intervention participants demonstrated greater average learning gains than non-participants.
+- Learning improvements varied across grades and districts.
+
 ## Recommendations
 - Strengthen attendance monitoring and learner engagement.
 - Investigate district-level learning gaps.
