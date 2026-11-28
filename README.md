@@ -41,7 +41,7 @@ and recommendations.
 
 ## Dashboard Preview
 ### Overview
-![Overview](Dashboard overview.png)
+![Overview](https://github.com/derrickOM/education-performance-analysis/blob/786b6fda266e835a6dfafd18c91ec0f8260d6fab/Dashboard%20overview.png)
 
 ### Details
 ![Details](Dashboard details.png)
