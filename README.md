@@ -38,3 +38,10 @@ do not establish causal relationships.
 ## Project Files
 The Excel Workbook contains the raw data, cleaned data, data dictionary, cleaning log, analysis, dashboard 
 and recommendations.
+
+## Dashboard Preview
+### Overview
+![overview](Dashboard overview.png)
+
+### Details
+![details](Dashboard details.png)
