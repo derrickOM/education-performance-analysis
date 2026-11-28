@@ -41,7 +41,7 @@ and recommendations.
 
 ## Dashboard Preview
 ### Overview
-![overview](Dashboard overview.png)
+![Overview](Dashboard overview.png)
 
 ### Details
-![details](Dashboard details.png)
+![Details](Dashboard details.png)
