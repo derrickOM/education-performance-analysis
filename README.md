@@ -1,9 +1,9 @@
-# Education Analysis and Learning Outcomes Analysis
+# Education Analysis & Learning Outcomes Analysis
 
 ## Project Overview
 An Excel-based data analytics project exploring learner performance, attendance and intervention participation
-across Schools and Districts.
-This project uses a synthetic dataset of 1200 learners with Baseline and Endline assessments records.
+across schools and districts.
+This project uses a synthetic dataset of 1,200 learners with Baseline and Endline assessments records.
 
 ## Tools Used
 - Microsoft Excel
@@ -13,7 +13,7 @@ This project uses a synthetic dataset of 1200 learners with Baseline and Endline
 
 ## Key Activities
 - Cleaned and prepared learner assessment data.
-- Conducted exploratory data analysis(EDA).
+- Conducted exploratory data analysis (EDA).
 - Compared Literacy and Numeracy performances across assessment periods.
 - Analyzed outcomes by grade, gender, district, attendance and intervention participation.
 - Developed an interactive Excel dashboard.
