@@ -44,4 +44,4 @@ and recommendations.
 ![Overview](https://github.com/derrickOM/education-performance-analysis/blob/786b6fda266e835a6dfafd18c91ec0f8260d6fab/Dashboard%20overview.png)
 
 ### Details
-![Details](https://github.com/derrickOM/education-performance-analysis/blob/156922b2d763e3957e295aacf78e4935ef9bb95a/Dashboard%20details.png)
+![Details]
